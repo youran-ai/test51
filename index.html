@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,20 @@
 </head>
 <body>
     <h1>推箱子游戏</h1>
-    <div id="game-board"></div>
+    <div id="game-container">
+        <div id="game-info">
+            <div>关卡: <span id="level-display">1</span></div>
+            <div>步数: <span id="steps-display">0</span></div>
+            <button id="reset-btn">重置关卡</button>
+            <button id="next-level-btn" style="display: none;">下一关</button>
+        </div>
+        <div id="game-board"></div>
+        <div id="game-controls">
+            <p>使用方向键或WASD移动</p>
+            <button id="undo-btn">撤销</button>
+        </div>
+    </div>
+    
     <script src="script.js"></script>
 </body>
 </html>
